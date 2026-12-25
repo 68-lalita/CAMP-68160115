@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>แนะนำตัวเอง - ลลิตา โสภากุล</title>
+    <title>แนะนำตัวเอง - นางสาวลลิตา โสภากุล (จัสมิน)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -20,42 +20,64 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            padding: 24px;
-            background: radial-gradient(circle at top left, #e0e7ff 0%, #f8fafc 45%, #dbeafe 100%);
-            color: #0f172a;
+            padding: 28px 20px;
+            color: #2f4338;
+            position: relative;
+            overflow-x: hidden;
+            /* พื้นหลังท้องฟ้าและทุ่งหญ้าดอกไม้โทนสีอ่อน */
+            background: linear-gradient(180deg, #dff3ff 0%, #eefaf0 48%, #d7f0d4 100%);
+        }
+
+        /* ลวดลายลานดอกไม้ทุ่งหญ้าด้านล่าง (SVG ในตัว) */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 420' preserveAspectRatio='none'%3E%3Cpath fill='%23c8e9c4' d='M0,260 C240,190 480,300 760,235 C1030,175 1240,255 1440,210 L1440,420 L0,420 Z'/%3E%3Cpath fill='%23b5e1b0' d='M0,315 C280,260 520,340 820,285 C1080,240 1280,305 1440,275 L1440,420 L0,420 Z'/%3E%3Cg opacity='0.95'%3E%3Ccircle cx='120' cy='310' r='8' fill='%23ffd6e0'/%3E%3Ccircle cx='120' cy='310' r='3.5' fill='%23ffe599'/%3E%3Ccircle cx='210' cy='345' r='7' fill='%23fff8d6'/%3E%3Ccircle cx='210' cy='345' r='3' fill='%23ffb8c9'/%3E%3Ccircle cx='330' cy='300' r='9' fill='%23e5d9ff'/%3E%3Ccircle cx='330' cy='300' r='3.5' fill='%23ffe599'/%3E%3Ccircle cx='490' cy='355' r='8' fill='%23ffd6e0'/%3E%3Ccircle cx='490' cy='355' r='3.5' fill='%23fff4b8'/%3E%3Ccircle cx='650' cy='325' r='7' fill='%23ffffff'/%3E%3Ccircle cx='650' cy='325' r='3' fill='%23ffe082'/%3E%3Ccircle cx='830' cy='350' r='9' fill='%23ffd6e0'/%3E%3Ccircle cx='830' cy='350' r='3.5' fill='%23ffe599'/%3E%3Ccircle cx='980' cy='315' r='8' fill='%23e5d9ff'/%3E%3Ccircle cx='980' cy='315' r='3.5' fill='%23ffe082'/%3E%3Ccircle cx='1150' cy='340' r='8' fill='%23ffffff'/%3E%3Ccircle cx='1150' cy='340' r='3.5' fill='%23ffb8c9'/%3E%3Ccircle cx='1320' cy='305' r='9' fill='%23ffd6e0'/%3E%3Ccircle cx='1320' cy='305' r='3.5' fill='%23ffe599'/%3E%3C/g%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: bottom center;
+            background-size: 100% 320px;
         }
 
         .form-card {
+            position: relative;
+            z-index: 1;
             width: 100%;
-            max-width: 540px;
-            background: rgba(255, 255, 255, 0.96);
-            border: 1px solid #e2e8f0;
+            max-width: 560px;
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
             border-radius: 24px;
             padding: 36px 32px;
-            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+            box-shadow: 0 18px 40px rgba(72, 118, 86, 0.14);
         }
 
         .badge {
             display: inline-block;
             font-size: 12px;
             font-weight: 600;
-            color: #4338ca;
-            background: #eef2ff;
-            padding: 6px 12px;
+            color: #4f7758;
+            background: #eaf7eb;
+            border: 1px solid #cce8cf;
+            padding: 6px 14px;
             border-radius: 999px;
             margin-bottom: 14px;
         }
 
         h1 {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 700;
-            line-height: 1.25;
-            margin-bottom: 6px;
+            color: #2b4133;
+            line-height: 1.3;
+            margin-bottom: 4px;
         }
 
         .lead {
             font-size: 14px;
-            color: #64748b;
+            color: #6b8172;
             margin-bottom: 24px;
         }
 
@@ -78,105 +100,62 @@
         label {
             font-size: 13px;
             font-weight: 600;
-            color: #334155;
+            color: #425c4b;
         }
 
-        input,
-        textarea {
+        input {
             width: 100%;
             font-family: inherit;
             font-size: 14px;
-            color: #0f172a;
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
+            color: #2c3e33;
+            background: rgba(246, 252, 246, 0.92);
+            border: 1px solid #d5e6d7;
             border-radius: 12px;
             padding: 11px 14px;
-            transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+            cursor: default;
+            user-select: text;
         }
 
-        input:focus,
-        textarea:focus {
+        input:focus {
             outline: none;
-            background: #ffffff;
-            border-color: #4f46e5;
-            box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
-        }
-
-        textarea {
-            min-height: 92px;
-            resize: vertical;
+            border-color: #b7d9bb;
         }
 
         .actions {
-            margin-top: 22px;
+            margin-top: 24px;
             display: flex;
-            gap: 12px;
-            align-items: center;
+            justify-content: flex-end;
         }
 
-        .btn-primary {
-            flex: 1;
-            border: none;
-            border-radius: 12px;
-            padding: 12px 18px;
-            font-family: inherit;
-            font-size: 15px;
-            font-weight: 600;
-            color: #ffffff;
-            background: linear-gradient(135deg, #4f46e5 0%, #2563eb 100%);
-            cursor: pointer;
-            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.22);
-            transition: transform 0.15s, box-shadow 0.2s;
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-1px);
-            box-shadow: 0 14px 24px rgba(79, 70, 229, 0.28);
-        }
-
-        .btn-secondary {
+        .btn-github {
             text-decoration: none;
             border-radius: 12px;
-            padding: 12px 16px;
+            padding: 11px 20px;
             font-size: 14px;
             font-weight: 600;
-            color: #1e293b;
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            transition: background-color 0.2s;
+            color: #355940;
+            background: linear-gradient(135deg, #d7f0da 0%, #c8e9e2 100%);
+            border: 1px solid #b8dfbe;
+            box-shadow: 0 6px 14px rgba(72, 118, 86, 0.12);
+            transition: transform 0.15s, background 0.2s;
         }
 
-        .btn-secondary:hover {
-            background: #e2e8f0;
-        }
-
-        .status-msg {
-            margin-top: 14px;
-            font-size: 13px;
-            color: #047857;
-            background: #ecfdf5;
-            border: 1px solid #a7f3d0;
-            border-radius: 12px;
-            padding: 10px 14px;
-            display: none;
+        .btn-github:hover {
+            transform: translateY(-1px);
+            background: linear-gradient(135deg, #cae8ce 0%, #b8e0d7 100%);
         }
 
         @media (max-width: 560px) {
             .form-card {
                 padding: 26px 20px;
-                border-radius: 18px;
+                border-radius: 20px;
             }
 
             .form-grid {
                 grid-template-columns: 1fr;
             }
 
-            .actions {
-                flex-direction: column;
-            }
-
-            .btn-primary,
-            .btn-secondary {
+            .btn-github {
                 width: 100%;
                 text-align: center;
             }
@@ -185,60 +164,55 @@
 </head>
 <body>
     <main class="form-card">
-        <span class="badge">SE#15 · กลุ่ม 2 · มหาวิทยาลัยบูรพา</span>
-        <h1>แนะนำตัวเอง</h1>
-        <p class="lead">แบบฟอร์มข้อมูลนิสิตและลิงก์ผลงานบน GitHub</p>
+        <span class="badge">SE#15 · กลุ่มเรียน 2 · มหาวิทยาลัยบูรพา</span>
+        <h1>นางสาวลลิตา โสภากุล (จัสมิน)</h1>
+        <p class="lead">Lalita Sophakul</p>
 
-        <form id="introForm">
+        <form>
             <div class="form-grid">
                 <div class="field">
-                    <label for="fullname">ชื่อ-นามสกุล</label>
-                    <input id="fullname" name="fullname" type="text" value="ลลิตา โสภากุล" required>
+                    <label for="student_id">รหัสนิสิต</label>
+                    <input id="student_id" type="text" value="68160115" readonly>
                 </div>
 
                 <div class="field">
-                    <label for="student_id">รหัสนิสิต</label>
-                    <input id="student_id" name="student_id" type="text" value="68160115" required>
+                    <label for="group">กลุ่มเรียน</label>
+                    <input id="group" type="text" value="2" readonly>
                 </div>
 
                 <div class="field">
                     <label for="major">สาขาวิชา</label>
-                    <input id="major" name="major" type="text" value="วิศวกรรมซอฟต์แวร์" required>
+                    <input id="major" type="text" value="วิศวกรรมซอฟต์แวร์" readonly>
                 </div>
 
                 <div class="field">
                     <label for="faculty">คณะ</label>
-                    <input id="faculty" name="faculty" type="text" value="วิทยาการสารสนเทศ" required>
+                    <input id="faculty" type="text" value="วิทยาการสารสนเทศ" readonly>
+                </div>
+
+                <div class="field">
+                    <label for="university">มหาวิทยาลัย</label>
+                    <input id="university" type="text" value="มหาวิทยาลัยบูรพา" readonly>
+                </div>
+
+                <div class="field">
+                    <label for="birthday">วันเดือนปีเกิด</label>
+                    <input id="birthday" type="text" value="08/11/2006" readonly>
                 </div>
 
                 <div class="field full">
-                    <label for="github">GitHub Repository URL</label>
-                    <input id="github" name="github" type="url" value="https://github.com/68-lalita/CAMP-68160115" required>
+                    <label for="hobby">งานอดิเรก</label>
+                    <input id="hobby" type="text" value="ชอบดูซีรีย์ ฟังเพลง นอนเล่น" readonly>
                 </div>
 
                 <div class="field full">
-                    <label for="bio">แนะนำตัวสั้น ๆ</label>
-                    <textarea id="bio" name="bio">นิสิตชั้นปีที่ 2 สาขาวิศวกรรมซอฟต์แวร์ มหาวิทยาลัยบูรพา สนใจ UI/UX ใน Figma และพัฒนาเว็บแอปพลิเคชัน</textarea>
+                    <label for="contact">ช่องทางติดต่อ</label>
+                    <input id="contact" type="text" value="077-777-7777" readonly>
                 </div>
             </div>
 
-            <div class="actions">
-                <button type="submit" class="btn-primary">บันทึกข้อมูลตัวอย่าง</button>
-                <a class="btn-secondary" href="https://github.com/68-lalita/CAMP-68160115/tree/workshop-html-form" target="_blank" rel="noopener">เปิด Branch</a>
-            </div>
-
-            <div id="statusMsg" class="status-msg">ตรวจสอบข้อมูลฟอร์มเรียบร้อยแล้ว พร้อมแคปหน้าจอส่งงาน</div>
+    
         </form>
     </main>
-
-    <script>
-        const form = document.getElementById('introForm');
-        const statusMsg = document.getElementById('statusMsg');
-
-        form.addEventListener('submit', function (event) {
-            event.preventDefault();
-            statusMsg.style.display = 'block';
-        });
-    </script>
 </body>
 </html>
